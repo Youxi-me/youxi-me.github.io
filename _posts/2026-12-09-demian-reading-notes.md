@@ -4,14 +4,12 @@ title: 德米安｜阅读笔记
 date: 2026-12-09
 categories: ["阅读"]
 tags: ["阅读", "日常"]
+custom_css: /assets/css/demian.css
 ---
 
-<div style="display:flex;align-items:center;gap:1rem;margin:1rem 0 1.5rem">
-  <img src="/assets/img/demian-cover.jpg" alt="《德米安》书籍封面" style="width:120px;height:auto;flex:0 0 auto">
-  <h1 style="margin:0">《德米安》阅读笔记</h1>
-</div>
+{% include demian-frontispiece.html %}
 
-> 按阅读当天记录；日期精确到天。
+<!-- 续写时，复制下方从日期到感想的段落，放在总结之前。 -->
 
 ## 2026-12-09
 
@@ -24,5 +22,6 @@ tags: ["阅读", "日常"]
 写下这段文字触发的联想、疑问，或它与你当下经历的联系。
 
 ## 观后总结
+{: id="观后总结" .afterword }
 
 读完后回看：这本书给我留下了什么印象？哪些想法发生了变化？我最想记住的是什么？
