@@ -300,7 +300,7 @@ main article .content {
       background: url('../img/demian-quill.svg') center / contain no-repeat;
     }
 
-    &:has(+ blockquote)::before {
+    &.demian-chapter::before, &:has(+ blockquote)::before {
       background-image: url('../img/demian-book.svg');
     }
   }

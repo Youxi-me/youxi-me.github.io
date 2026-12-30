@@ -1,0 +1,19 @@
+{% assign bilibili_url = 'https://www.bilibili.com/video/' | append: include.id | append: '/' %}
+<figure class="hoshi-player">
+  <div class="hoshi-screen">
+    <a class="hoshi-poster embed-video" href="{{ bilibili_url | escape }}" target="_blank" rel="noopener" aria-label="在 B 站观看《わが星》">
+      <svg viewBox="0 0 68 48" aria-hidden="true">
+        <rect width="68" height="48" rx="11" fill="currentColor"/>
+        <path d="M28 14 46 24 28 34Z" fill="white"/>
+      </svg>
+    </a>
+  </div>
+  <template id="hoshi-video">
+    {% include embed/bilibili.html id=include.id %}
+  </template>
+  <figcaption>
+    <span role="status"></span>
+    《わが星》
+    <button type="button" class="hoshi-close" hidden>收起播放器</button>
+  </figcaption>
+</figure>
