@@ -1,0 +1,10 @@
+{% if page.slug == 'waga-hoshi' %}
+  {% comment %}Set the initial palette before paint, without changing the blog's saved theme.{% endcomment %}
+  <script>
+    document.documentElement.dataset.bsTheme = 'dark';
+    document.documentElement.toggleAttribute('data-theme-persisted', true);
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/waga-hoshi/post.css' | relative_url }}">
+  <script defer src="{{ '/assets/waga-hoshi/player.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/waga-hoshi/orbit.js' | relative_url }}"></script>
+{% endif %}
